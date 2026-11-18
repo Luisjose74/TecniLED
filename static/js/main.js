@@ -13,6 +13,14 @@ function toggleMenuMovil() {
   // Cambia el ícono: hamburguesa ↔ X
   abrir.classList.toggle('hidden');
   cerrar.classList.toggle('hidden');
+  // G1-1002: el lector de pantalla anuncia si el menú quedó abierto o cerrado
+  var boton = document.getElementById('boton-menu-movil');
+  if (boton) {
+    var abierto = !menu.classList.contains('hidden');
+    boton.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+    boton.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+    boton.setAttribute('title', abierto ? 'Cerrar menú' : 'Abrir menú');
+  }
 }
 
 
@@ -22,6 +30,7 @@ function abrirCarrito() {
   var fondo = document.getElementById('carrito-fondo');
   if (!carrito || !fondo) return;
   carrito.classList.add('abierto');
+  carrito.inert = false;   // G1-1002: el lector de pantalla ya puede leer el carrito
   fondo.classList.remove('hidden');
   document.body.style.overflow = 'hidden';   // evita que la página de atrás haga scroll
 }
@@ -31,6 +40,7 @@ function cerrarCarrito() {
   var fondo = document.getElementById('carrito-fondo');
   if (!carrito || !fondo) return;
   carrito.classList.remove('abierto');
+  carrito.inert = true;    // G1-1002: cerrado, el lector de pantalla lo ignora
   fondo.classList.add('hidden');
   document.body.style.overflow = '';
 }

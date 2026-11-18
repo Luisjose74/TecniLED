@@ -21,7 +21,7 @@
   <span class="font-black tracking-tight"><span class="text-xl text-gray-900 dark:text-white">TECNI</span><span class="text-2xl text-sky-600 dark:text-sky-400">L</span><span class="text-2xl text-green-600 dark:text-green-400">E</span><span class="text-2xl text-red-600 dark:text-red-500">D</span></span>
 </a>
       <!-- 2. Menú de escritorio (se oculta en celulares con "hidden md:flex") -->
-      <nav class="hidden md:flex gap-2 lg:gap-4 items-center">
+        <nav aria-label="Menú principal" class="hidden md:flex gap-2 lg:gap-4 items-center">
 
         <!-- Inicio -->
         <a href="{% url 'inicio' %}" class="group relative px-4 py-2 font-semibold text-gray-600 hover:text-[#F2AE30] dark:text-gray-300 transition-all flex items-center gap-2 rounded-xl hover:bg-[#F2AE30]/10 overflow-hidden">
@@ -116,7 +116,7 @@
         </button>
 
         <!-- Botón hamburguesa: solo en celulares -->
-        <button type="button" onclick="toggleMenuMovil()"aria-label="Abrir menú" title="Abrir menú" class="md:hidden p-2 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
+        <button type="button" id="boton-menu-movil" onclick="toggleMenuMovil()" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil" title="Abrir menú" class="md:hidden p-2 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-full transition-colors">
           <svg aria-hidden="true" id="icono-menu-abrir" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
           <svg aria-hidden="true" id="icono-menu-cerrar" class="hidden w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
         </button>
