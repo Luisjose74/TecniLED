@@ -1,0 +1,40 @@
+{% extends 'almacenamiento/base.html' %}
+
+{% block titulo %}Contenedores{% endblock %}
+
+{% block contenido %}
+  <h1>Contenedores</h1>
+
+  <table>
+    <caption>Lista de contenedores</caption>
+    <thead>
+      <tr>
+        <th scope="col">Nombre</th>
+        <th scope="col">Categoría</th>
+        <th scope="col">Cantidad</th>
+        <th scope="col">Fecha</th>
+        <th scope="col">Fecha de ingreso</th>
+        <th scope="col">Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for contenedor in contenedores %}
+        <tr>
+          <td>{{ contenedor.nombre }}</td>
+          <td>{{ contenedor.get_categoria_display }}</td>
+          <td>{{ contenedor.cantidad }}</td>
+          <td>{{ contenedor.fecha|date:"d/m/Y" }}</td>
+          <td>{{ contenedor.fecha_ingreso|date:"d/m/Y" }}</td>
+          <td>
+            <a href="{% url 'almacenamiento_editar' contenedor.pk %}">Editar</a>
+            <a href="{% url 'almacenamiento_eliminar' contenedor.pk %}">Eliminar</a>
+          </td>
+        </tr>
+      {% empty %}
+        <tr>
+          <td colspan="6">No hay contenedores.</td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}

@@ -1,0 +1,89 @@
+/* Estilos básicos. */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+nav {
+  padding: 14px 20px;
+  background-color: #111827;
+}
+
+nav a {
+  margin-right: 16px;
+  color: #f2ae30;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+main {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+caption {
+  margin-bottom: 8px;
+  font-weight: bold;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  text-align: left;
+}
+
+th {
+  background-color: #f9fafb;
+}
+
+form {
+  max-width: 480px;
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+select {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  background-color: #f2ae30;
+  color: #000000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d99b28;
+}
+
+td a {
+  margin-right: 8px;
+}

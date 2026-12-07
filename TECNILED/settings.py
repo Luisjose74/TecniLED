@@ -44,6 +44,8 @@ INSTALLED_APPS = [
     'compras',
     'reportes',
     'notificaciones.apps.NotificacionesConfig',
+    # Módulo de práctica: CRUD de contenedores.
+    'almacenamiento',
 ]
 
 MIDDLEWARE = [

@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block titulo %}Almacenamiento{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'almacenamiento/estilos.css' %}">
+</head>
+<body>
+
+  {% include 'almacenamiento/_menu.html' %}
+
+  <main>
+    {% block contenido %}{% endblock %}
+  </main>
+
+</body>
+</html>

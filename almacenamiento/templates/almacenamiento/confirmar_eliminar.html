@@ -1,0 +1,15 @@
+{% extends 'almacenamiento/base.html' %}
+
+{% block titulo %}Eliminar contenedor{% endblock %}
+
+{% block contenido %}
+  <h1>Eliminar contenedor</h1>
+
+  <p>¿Seguro que quieres eliminar "{{ contenedor.nombre }}"?</p>
+
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit">Sí, eliminar</button>
+    <a href="{% url 'almacenamiento_lista' %}">Cancelar</a>
+  </form>
+{% endblock %}

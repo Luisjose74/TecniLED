@@ -1,0 +1,15 @@
+{% extends 'almacenamiento/base.html' %}
+
+{% block titulo %}{% if contenedor %}Editar{% else %}Nuevo{% endif %} contenedor{% endblock %}
+
+{% block contenido %}
+  <h1>{% if contenedor %}Editar contenedor{% else %}Nuevo contenedor{% endif %}</h1>
+
+  <form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+
+    <button type="submit">Guardar</button>
+    <a href="{% url 'almacenamiento_lista' %}">Cancelar</a>
+  </form>
+{% endblock %}

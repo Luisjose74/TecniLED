@@ -31,7 +31,9 @@ urlpatterns = [
     path('', include('Usuarios.urls')),
     path('', include('productos.urls')),
     path('', include('compras.urls')),
-    path('', include('reportes.urls')),   
+    path('', include('reportes.urls')),
+    # Módulo de práctica: CRUD de contenedores.
+    path('almacenamiento/', include('almacenamiento.urls')),
 ]
 
 
